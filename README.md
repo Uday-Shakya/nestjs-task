@@ -1,6 +1,3 @@
-# Nest.js API with PostgreSQL & JWT Auth
-
-A comprehensive Nest.js API featuring PostgreSQL integration, TypeORM, JWT Authentication, and a specific implementation for Users and Tasks.
 
 ## Features
 
